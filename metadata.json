@@ -1,0 +1,6 @@
+{
+  "name": "Server Link",
+  "description": "An intuitive and beautifully designed Android app to connect with the local/Ngrok mini Python server, request files/camera permissions, and receive real-time notifications.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
